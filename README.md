@@ -1,14 +1,14 @@
 # Hola, soy Ignacio Nicolás Fadón 👋
 
-## Software Engineer | Buenos Aires, Argentina 🇦🇷
+## Desarrollador Full Stack | Buenos Aires, Argentina 🇦🇷
 
-Desarrollador de Software enfocado en la construcción de soluciones eficientes de backend y bases de datos relacionales. Estudiante avanzado en la UTN y con bases en Ciencias Físicas (UBA). Resolutivo, orientado a buenas prácticas algorítmicas y con capacidad probada para liderar implementaciones end-to-end adaptables y escalables.
+Desarrollador full stack. Trabajo como Software Engineer en Codebless desde enero de 2024, con Node.js, TypeScript, Python, PostgreSQL y Supabase, y también con C#/.NET. En noviembre de 2026 me recibí de Técnico Universitario en Programación en la UTN Facultad Regional Avellaneda. Antes cursé tres años de Física en la UBA.
 
 <div align="left">
-  <a href="https://linkedin.com/in/ignacio-fadon-261a21170" target="_blank">
+  <a href="https://www.linkedin.com/in/ignacio-nicolas-fadon/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="http://plum-dunlin-907240.hostingersite.com" target="_blank">
+  <a href="https://ignaciofadon.vercel.app/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=Vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:ignacio_nico09@hotmail.com" target="_blank">
@@ -20,7 +20,7 @@ Desarrollador de Software enfocado en la construcción de soluciones eficientes 
 
 ### 🛠️ Stack Tecnológico
 
-[![Mis Habilidades](https://skillicons.dev/icons?i=ts,nodejs,python,c,cs,postgres,mysql,supabase,react,astro,tailwind,git,linux)](https://skillicons.dev)
+[![Mis Habilidades](https://skillicons.dev/icons?i=ts,nodejs,python,c,cs,dotnet,postgres,mysql,supabase,react,astro,tailwind,git,docker,linux)](https://skillicons.dev)
 
 <br />
 
@@ -28,9 +28,10 @@ Desarrollador de Software enfocado en la construcción de soluciones eficientes 
 
 | Proyecto | Tecnologías | Descripción |
 | :--- | :--- | :--- |
-| **Task Manager Full-Stack** | Astro, Tailwind CSS, Supabase, PostgreSQL | Plataforma web transaccional para la gestión de tareas con persistencia de datos en tiempo real y autenticación segura. |
-| **Portfolio Web Profesional** | Astro, Tailwind CSS | Diseño, desarrollo integral y despliegue de una plataforma optimizada (Core Web Vitals) y diseño adaptativo. |
-| **Landing Page Corporativa** | HTML5, Tailwind CSS | Maquetación semántica y prototipo web responsivo para servicios legales (Bentos) aplicando principios de UI/UX. |
+| [**Artboxd**](https://artboxd.art) | Angular, NestJS, TypeScript, MongoDB | Red social y bitácora de arte: se publican obras y muestras con una reseña, se comentan y se les da me gusta. |
+| **Sitio de Bentos Gestoría** | HTML, CSS, Tailwind CSS | Sitio de la gestoría. Presenta los servicios de mensajería, gestoría y paquetería, y los datos para escribirles. |
+| [**Task Manager**](https://github.com/Rama1520/Taskmanager) | Astro, Tailwind CSS, Supabase, PostgreSQL | Gestor de tareas con CRUD por sesión. |
+| [**Sistema de Tickets**](https://github.com/Rama1520/Ticket-system) | Astro, Tailwind CSS, Supabase | Sistema de tickets para un taller de reparación de hardware, con estados, presupuestos y control de garantía. |
 
 <br />
 
