@@ -29,7 +29,7 @@ Desarrollador full stack. Trabajo como Software Engineer en Codebless desde ener
 | Proyecto | Tecnologías | Descripción |
 | :--- | :--- | :--- |
 | [**Artboxd**](https://artboxd.art) | Angular, NestJS, TypeScript, MongoDB | Red social y bitácora de arte: se publican obras y muestras con una reseña, se comentan y se les da me gusta. |
-| **Sitio de Bentos Gestoría** | HTML, CSS, Tailwind CSS | Sitio de la gestoría. Presenta los servicios de mensajería, gestoría y paquetería, y los datos para escribirles. |
+| [**Sitio de Bentos Gestoría**](https://bentos.site) | HTML, CSS, Tailwind CSS | Sitio de la gestoría. Presenta los servicios de mensajería, gestoría y paquetería, y los datos para escribirles. |
 | [**Task Manager**](https://github.com/Rama1520/Taskmanager) | Astro, Tailwind CSS, Supabase, PostgreSQL | Gestor de tareas con CRUD por sesión. |
 | [**Sistema de Tickets**](https://github.com/Rama1520/Ticket-system) | Astro, Tailwind CSS, Supabase | Sistema de tickets para un taller de reparación de hardware, con estados, presupuestos y control de garantía. |
 
